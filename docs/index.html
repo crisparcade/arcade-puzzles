@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CrispArcade Open-Source Puzzle &amp; Cognitive Scoring Reference</title>
+  <meta name="description" content="Zero-dependency Go library, CLI, and MCP reference for deterministic 15-Puzzle solvability, Tower of Hanoi optimal moves, Stroop accuracy, Dual N-Back scoring, and UTC daily seeds." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 820px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.65; color: #181715; background: #f8f5ef; }
+    h1, h2 { line-height: 1.25; }
+    a { color: #91371d; }
+    table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; background: #fff; }
+    th, td { border: 1px solid #d7cfc2; padding: 0.6rem 0.75rem; text-align: left; }
+    th { background: #141312; color: #f8f5ef; }
+    code { background: #ece6db; padding: 0.12rem 0.35rem; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CrispArcade Open-Source Puzzle &amp; Cognitive Scoring Reference</h1>
+    <p>Companion documentation for <a href="https://github.com/crisparcade/arcade-puzzles">github.com/crisparcade/arcade-puzzles</a> and the live zero-login browser micro-game hub at <a href="https://crisparcade.com/">CrispArcade</a>.</p>
+  </header>
+  <main>
+    <h2>Launch Lineup &amp; Algorithmic Invariants</h2>
+    <table>
+      <thead>
+        <tr><th>Micro-Game</th><th>Mathematical / Scoring Rule</th><th>Live Browser Version</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Stroop Color Test</td><td>60-second ink-vs-word interference accuracy &amp; median RT</td><td><a href="https://crisparcade.com/stroop-test">Play Stroop Color Test</a></td></tr>
+        <tr><td>Dual N-Back</td><td>3&times;3 spatial + Web Audio stream; &ge;80% level-up, &lt;50% level-down</td><td><a href="https://crisparcade.com/dual-n-back">Play Dual N-Back Online</a></td></tr>
+        <tr><td>Pipes Puzzle</td><td>Spanning-tree generator guarantees connected loop-free grids</td><td><a href="https://crisparcade.com/pipes-puzzle">Play Pipes Puzzle Online</a></td></tr>
+        <tr><td>Draw a Perfect Circle</td><td>Normalized radial standard deviation against mean stroke radius</td><td><a href="https://crisparcade.com/perfect-circle">Draw a Perfect Circle</a></td></tr>
+        <tr><td>15 Puzzle</td><td>Inversion count + blank-row parity invariant + Manhattan distance</td><td><a href="https://crisparcade.com/15-puzzle">Play 15 Puzzle Online</a></td></tr>
+        <tr><td>Spacebar Clicker</td><td>Average CPS + sliding 1,000 ms peak burst window</td><td><a href="https://crisparcade.com/spacebar-clicker">Spacebar Clicker Test</a></td></tr>
+        <tr><td>Water Sort Puzzle</td><td>Solver-verified starting tube states across Easy / Medium / Hard</td><td><a href="https://crisparcade.com/water-sort">Play Water Sort Puzzle</a></td></tr>
+        <tr><td>Tower of Hanoi</td><td>Benchmarked against exact mathematical optimum <code>2^n - 1</code></td><td><a href="https://crisparcade.com/tower-of-hanoi">Play Tower of Hanoi Online</a></td></tr>
+        <tr><td>Daily 3-Game Run</td><td>Deterministic UTC calendar seed shared by all players</td><td><a href="https://crisparcade.com/daily-challenge">Daily 3-Game Arcade Run</a></td></tr>
+      </tbody>
+    </table>
+    <h2>Resources</h2>
+    <ul>
+      <li>Live Hub: <a href="https://crisparcade.com/">CrispArcade (crisparcade.com)</a></li>
+      <li>Go Package Docs: <a href="https://pkg.go.dev/github.com/crisparcade/arcade-puzzles">pkg.go.dev/github.com/crisparcade/arcade-puzzles</a></li>
+      <li>Technical Reference: <a href="https://telegra.ph/Browser-Micro-Game-Solvability-Scoring-Formulas--Daily-Seed-Reference-12-28">Telegraph Algorithm Notes</a></li>
+      <li>About &amp; Privacy: <a href="https://crisparcade.com/about">About CrispArcade</a> &middot; <a href="https://crisparcade.com/privacy">Privacy Policy</a></li>
+    </ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "@crisparcade/arcade-puzzles",
+  "version": "0.1.0",
+  "description": "Zero-dependency Go library, Node CLI, and stdio MCP server for deterministic browser micro-game solvability and cognitive scoring (companion to CrispArcade).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://crisparcade.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crisparcade/arcade-puzzles.git"
+  },
+  "bin": {
+    "arcade-puzzles": "./cli.mjs",
+    "arcade-puzzles-mcp": "./mcp-server.mjs"
+  },
+  "keywords": [
+    "15-puzzle",
+    "tower-of-hanoi",
+    "stroop-test",
+    "dual-n-back",
+    "browser-games",
+    "mcp"
+  ]
+}

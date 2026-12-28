@@ -1,0 +1,12 @@
+{
+  "name": "crisparcade-arcade-puzzles",
+  "version": "0.1.0",
+  "description": "Deterministic puzzle solvability, cognitive scoring, and daily-seed utilities for CrispArcade.",
+  "homepage": "https://crisparcade.com/",
+  "mcpServers": {
+    "arcade-puzzles": {
+      "command": "node",
+      "args": ["./mcp-server.mjs"]
+    }
+  }
+}
