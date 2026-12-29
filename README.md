@@ -46,6 +46,8 @@ node cli.mjs daily-seed 2026-12-28
 - **Mataroa Engineering Post (Dofollow)**: [Deterministic Browser Micro-Games](https://crisparcadegames.mataroa.blog/blog/deterministic-browser-micro-games-15-puzzle-parity-spanning-tree-pipes-sub-pixel-circle-scoring/)
 - **DEV.to Engineering Post**: [Building 8 Zero-Dependency Browser Micro-Games](https://dev.to/jian_hu/building-8-zero-dependency-browser-micro-games-15-puzzle-parity-spanning-tree-pipes-sub-pixel-ejd)
 
+- **Indie Hackers Product Page**: [indiehackers.com/product/crisparcade](https://www.indiehackers.com/product/crisparcade)
+
 ## License
 
 MIT — Copyright (c) 2026 [CrispArcade](https://crisparcade.com/).
