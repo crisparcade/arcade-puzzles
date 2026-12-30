@@ -1,0 +1,11 @@
+site_name: CrispArcade Puzzle Algorithms & Scoring Docs
+site_description: Solvability proofs, cognitive scoring formulas, and deterministic UTC daily seeds powering CrispArcade browser micro-games.
+site_url: https://arcade-puzzles.readthedocs.io/en/latest/
+repo_url: https://github.com/crisparcade/arcade-puzzles
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Logic Puzzle Solvability: solvability.md
+  - Cognitive & Daily Seed Specs: cognitive-scoring.md
