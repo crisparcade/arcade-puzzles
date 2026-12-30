@@ -51,3 +51,8 @@ node cli.mjs daily-seed 2026-12-28
 ## License
 
 MIT — Copyright (c) 2026 [CrispArcade](https://crisparcade.com/).
+
+## Documentation & Live Mirrors
+
+- **Read the Docs**: https://arcade-puzzles.readthedocs.io/en/latest/
+- **Browser Puzzle Lab Notes (Blogger)**: https://crisparcade-notes.blogspot.com/2026/12/deterministic-daily-seeds-and.html
